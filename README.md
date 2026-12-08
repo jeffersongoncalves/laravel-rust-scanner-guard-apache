@@ -26,8 +26,8 @@ Rust port of [jeffersongoncalves/laravel-scanner-guard-apache](https://github.co
 
 ```toml
 [dependencies]
-laravel-rust-scanner-guard = "0.2"
-laravel-rust-scanner-guard-apache = "0.2"
+jeffersongoncalves-laravel-rust-scanner-guard = "0.2"
+jeffersongoncalves-laravel-rust-scanner-guard-apache = "0.2"
 ```
 
 ```rust
